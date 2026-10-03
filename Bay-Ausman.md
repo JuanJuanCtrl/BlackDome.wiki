@@ -1,0 +1,2 @@
+Bay Ausman is Black Dome's protagonist. The player can't visibly see him, as they take the perspective of him. Apart from dialogue choices, he tends to be a silent character across the game.
+After meeting Agnes Blackwood, he becomes a member of The Outdomers. He gets involved with the Research Committee, along with Morgana.
