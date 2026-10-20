@@ -1,0 +1,3 @@
+I've finally decided on what art style Black Dome will have. Throughout early development, I was thinking about borrowing assets and all that. But since I'm not the best artist, I thought about making the art style gritty and dark.
+Right now, the game assets are all placeholders—such as character design, backgrounds. The only things which are not placeholders are audios, those are the ones that will stay.
+I will first develop the characters on paper, then translate that to digital. Same for the backgrounds and other assets which are currently placeholders.
